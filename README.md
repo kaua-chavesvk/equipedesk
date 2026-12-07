@@ -1,5 +1,7 @@
 # EquipeDesk
 
+**Português** · [English](README.en.md)
+
 SaaS de atendimento interno em português do Brasil e inglês. Next.js App Router, React, TypeScript estrito, Tailwind CSS, Supabase Auth e PostgreSQL com RLS. A aplicação oferece uma demonstração explorável sem credenciais e uma integração com Supabase para persistência e autenticação real.
 
 Documentação atualizada em **17/11/2026**. As evidências de cada entrega estão em [docs/progress.md](docs/progress.md).
